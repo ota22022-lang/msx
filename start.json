@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "parameter": "menu:https://ota22022-lang.github.io/msx/data/menu.json"
 }
+
 "title": "OTT Player",
   "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYFdfkDtzsopMfJ7HCdjmlZUajAaoG7St0WW9FhtZRPg&s=10",
   "url": "http://widget.ottplayer.tv"
